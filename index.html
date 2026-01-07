@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Porsche Official Website Clone</title>
+    <style>
+        /* CSS RESET & BASE STYLES */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Porsche Next", "Arial", sans-serif;
+        }
+
+        body {
+            background-color: #fff;
+            color: #000;
+            line-height: 1.6;
+        }
+
+        /* NAVIGATION */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background: rgba(255, 255, 255, 0.95);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #e2e2e2;
+        }
+
+        .logo img {
+            height: 40px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+        }
+
+        .nav-links li {
+            margin: 0 15px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #000;
+            font-weight: 600;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #d5001c;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.4)), 
+                        url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            padding-top: 60px;
+        }
+
+        .hero-content h1 {
+            font-size: 70px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin-bottom: 10px;
+        }
+
+        .hero-content p {
+            font-size: 24px;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        .cta-buttons a {
+            padding: 12px 35px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+            text-transform: uppercase;
+            transition: 0.3s;
+            display: inline-block;
+            margin: 10px;
+        }
+
+        .btn-primary {
+            background: #d5001c;
+            color: white;
+            border: 1px solid #d5001c;
+        }
+
+        .btn-primary:hover {
+            background: #b00018;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 1px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: black;
+        }
+
+        /* MODELS SECTION */
+        .models-section {
+            padding: 80px 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .models-section h2 {
+            font-size: 32px;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .models-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 30px;
+        }
+
+        .model-card {
+            background: #f8f8f8;
+            padding: 40px;
+            border-radius: 4px;
+            transition: 0.4s;
+            cursor: pointer;
+            overflow: hidden;
+        }
+
+        .model-card:hover {
+            background: #efefef;
+        }
+
+        .model-card img {
+            width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+            transition: transform 0.6s ease;
+        }
+
+        .model-card:hover img {
+            transform: scale(1.08);
+        }
+
+        .model-card h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .model-card .price {
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #191c1e;
+            color: #fff;
+            padding: 60px 40px;
+            text-align: center;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 40px; }
+            .nav-links { display: none; }
+            .models-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/d/df/Porsche_logo.svg" alt="Porsche">
+        </div>
+        <ul class="nav-links">
+            <li><a href="#">Models</a></li>
+            <li><a href="#">Vehicles</a></li>
+            <li><a href="#">Service</a></li>
+            <li><a href="#">Experience</a></li>
+            <li><a href="#">Shop</a></li>
+        </ul>
+        <div style="font-size: 20px; cursor: pointer;">=</div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Taycan GTS</h1>
+            <p>The pure expression of a Porsche electric sports car.</p>
+            <div class="cta-buttons">
+                <a href="#" class="btn-primary">Build Your Own</a>
+                <a href="#" class="btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="models-section">
+        <h2>Explore Models</h2>
+        <div class="models-grid">
+            <div class="model-card">
+                <img src="https://files.porsche.com/filestore/image/multimedia/none/911-carrera-modelimage-sideshot/model/7936656c-0e06-11ef-811a-005056bbdc38/porsche-model.png" alt="911 Carrera">
+                <h3>911 Carrera</h3>
+                <p class="price">From $120,100</p>
+            </div>
+            <div class="model-card">
+                <img src="https://files.porsche.com/filestore/image/multimedia/none/taycan-modelimage-sideshot/model/643d2c94-0f27-11ef-811a-005056bbdc38/porsche-model.png" alt="Taycan">
+                <h3>Taycan</h3>
+                <p class="price">From $99,400</p>
+            </div>
+            <div class="model-card">
+                <img src="https://files.porsche.com/filestore/image/multimedia/none/macan-modelimage-sideshot/model/2d69b910-6c9f-11ee-810a-005056bbdc38/porsche-model.png" alt="Macan">
+                <h3>Macan Electric</h3>
+                <p class="price">From $78,800</p>
+            </div>
+            <div class="model-card">
+                <img src="https://files.porsche.com/filestore/image/multimedia/none/panamera-modelimage-sideshot/model/04e844f2-8957-11ee-810d-005056bbdc38/porsche-model.png" alt="Panamera">
+                <h3>Panamera</h3>
+                <p class="price">From $102,800</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2024 Porsche Cars North America, Inc. Legal notice. Privacy Policy. Cookie Policy.</p>
+    </footer>
+
+</body>
+</html>
